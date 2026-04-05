@@ -1,0 +1,75 @@
+/* NAVBAR CHUẨN LONG CHÂU */
+.navbar-top {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+/* Nút 3 gạch màu xanh */
+.btn-hamburger {
+    background: transparent;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.btn-hamburger:hover { opacity: 0.7; }
+
+/* Thanh tìm kiếm xịn */
+.search-bar-custom {
+    border-radius: 50px;
+    box-shadow: 0 2px 10px rgba(0, 184, 148, 0.05);
+}
+.search-bar-custom input {
+    border-radius: 50px 0 0 50px !important;
+    border: 2px solid #00b894 !important;
+    border-right: none !important;
+    padding: 12px 25px;
+    font-size: 15px;
+}
+.search-bar-custom input:focus {
+    box-shadow: none !important;
+}
+.search-bar-custom button {
+    border-radius: 0 50px 50px 0 !important;
+    border: 2px solid #00b894 !important;
+    background: #00b894;
+    color: white;
+    padding: 0 25px;
+    transition: 0.2s;
+}
+.search-bar-custom button:hover { background: #00947a; border-color: #00947a !important; }
+
+/* Thanh danh mục ngang */
+.navbar-bottom {
+    background: #ffffff;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+}
+.category-nav a {
+    color: #374151;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 16px 20px;
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+    text-transform: uppercase;
+    transition: 0.2s;
+}
+.category-nav a:hover, .category-nav a.active-nav {
+    color: #00b894;
+    border-bottom-color: #00b894;
+}
+
+/* Fix lỗi Dropdown bị cắt chữ */
+.filter-select {
+    padding: 10px 35px 10px 15px !important;
+    font-size: 14px !important;
+    color: #374151 !important;
+    border: 1px solid #d1d5db !important;
+    width: auto !important; /* Tự động giãn theo chữ */
+    min-width: 160px;
+    cursor: pointer;
+}
+.filter-select:focus {
+    border-color: #00b894 !important;
+    box-shadow: 0 0 0 3px rgba(0, 184, 148, 0.2) !important;
+}
